@@ -1,7 +1,7 @@
-Nombre: Milca Muñoz Contreras
-Fecha: 17 noviembre 2025
-Asignatura: Programacion Web
-Profesor: Felipe Flores Valdebenito
+Nombre: Milca Muñoz Contreras.
+Fecha: 17 noviembre 2025.
+Asignatura: Programacion Web.
+Profesor: Felipe Flores Valdebenito.
 
 Este proyecto corresponde al desarrollo de una aplicación web en Python utilizando el framework Flask. La solución implementa una estructura organizada con carpetas para plantillas y archivos estáticos, e incluye un menú principal que permite acceder a dos formularios interactivos. Cada formulario procesa los datos ingresados por el usuario para resolver los ejercicios solicitados, aplicando lógica en Python y mostrando los resultados de manera dinámica en la interfaz web.
 
