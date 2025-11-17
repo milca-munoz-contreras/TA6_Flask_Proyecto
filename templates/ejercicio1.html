@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Formulario de Notas{% endblock %}
+{% block content %}
+  <div class="card">
+    <h1>Formulario de Notas</h1>
+    {% if errors and errors|length %}
+      <div class="alert">
+        {% for e in errors %}<p>{{ e }}</p>{% endfor %}
+      </div>
+    {% endif %}
+    <form method="post" class="form">
+      <label>Nota 1:</label>
+      <input type="number" name="nota1" min="10" max="70" step="0.01" required />
+      <label>Nota 2:</label>
+      <input type="number" name="nota2" min="10" max="70" step="0.01" required />
+      <label>Nota 3:</label>
+      <input type="number" name="nota3" min="10" max="70" step="0.01" required />
+      <label>Asistencia (%):</label>
+      <input type="number" name="asistencia" min="0" max="100" step="0.01" required />
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+
+    {% if result %}
+      <div class="result">
+        <p><strong>Promedio:</strong> {{ result.promedio }}</p>
+        <p><strong>Estado:</strong> {{ result.estado }}</p>
+        <p><strong>Asistencia:</strong> {{ result.asistencia }}%</p>
+      </div>
+    {% endif %}
+  </div>
+{% endblock %}
